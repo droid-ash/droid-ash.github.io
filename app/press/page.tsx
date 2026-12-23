@@ -7,6 +7,19 @@ type Press = {
 
 const press: Press[] = [
   {
+    outlet: "ETEntrepreneur",
+    title:
+      "AI startup Noon acquires Bengaluru-based FinalRun to strengthen mobile engineering capabilities",
+    date: "Jun 2026",
+    url: "https://entrepreneur.economictimes.indiatimes.com/news/noon-acquires-finalrun-a-game-changer-for-ai-and-mobile-engineering/132091281",
+  },
+  {
+    outlet: "The Financial Express",
+    title: "Indian American AI founders acquire Bengaluru startup FinalRun",
+    date: "Jun 2026",
+    url: "https://www.financialexpress.com/life/technology-indian-american-ai-founders-acquire-bengaluru-startup-finalrun-4279859/",
+  },
+  {
     outlet: "Android Weekly #723 · Libraries & Code",
     title:
       "FinalRun agent — An AI-driven CLI that tests Android and iOS apps using plain-English YAML specs",

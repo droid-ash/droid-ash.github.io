@@ -54,7 +54,11 @@ export default function Home() {
         <ExtLink href="https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0#gid=0">
           97.4% success rate
         </ExtLink>{" "}
-        (113 / 116 tasks) — ahead of DroidRun (
+        (113 / 116 tasks;{" "}
+        <ExtLink href="https://github.com/final-run/finalrun-android-world-benchmark">
+          benchmark repository
+        </ExtLink>
+        ) — ahead of DroidRun (
         <ExtLink href="https://droidrun.ai/blog/we-raised-2-1m-to-unlock-mobile-for-ai/">
           €2.1M raised
         </ExtLink>
