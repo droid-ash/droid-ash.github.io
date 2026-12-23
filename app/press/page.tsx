@@ -9,7 +9,7 @@ const press: Press[] = [
   {
     outlet: "ETEntrepreneur",
     title:
-      "AI startup Noon acquires Bengaluru-based FinalRun to strengthen mobile engineering capabilities",
+      "Noon Acquires FinalRun: A Game Changer for AI and Mobile Engineering",
     date: "Jun 2026",
     url: "https://entrepreneur.economictimes.indiatimes.com/news/noon-acquires-finalrun-a-game-changer-for-ai-and-mobile-engineering/132091281",
   },
