@@ -49,7 +49,7 @@ const roles: Role[] = [
   },
   {
     company: "Whatfix",
-    title: "SDE-II, Android",
+    title: "Senior Software Engineer",
     period: "Apr 2022 — Nov 2024",
     url: "https://whatfix.com",
     bullets: [

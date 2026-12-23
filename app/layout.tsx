@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ashish Yadav — Member of Technical Staff, Noon",
   description:
-    "Member of Technical Staff at Noon and former co-founder and CTO of FinalRun. Previously SDE-II at Whatfix and early engineer at Leap and SmartBeings.",
+    "Member of Technical Staff at Noon and former co-founder and CTO of FinalRun. Previously Senior Software Engineer at Whatfix and early engineer at Leap and SmartBeings.",
 };
 
 const themeScript = `
