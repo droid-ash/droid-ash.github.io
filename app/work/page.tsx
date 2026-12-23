@@ -34,7 +34,7 @@ const roles: Role[] = [
   {
     company: "FinalRun",
     title: "Co-founder & CTO",
-    period: "Nov 2024 — Jun 2026",
+    period: "Nov 2024 — May 2026",
     url: "https://www.finalrun.app/",
     bullets: [
       "Built an AI QA agent for mobile apps that turns product intent into reliable end-to-end test runs on iOS and Android.",
