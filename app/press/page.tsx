@@ -7,6 +7,19 @@ type Press = {
 
 const press: Press[] = [
   {
+    outlet: "ETEntrepreneur",
+    title:
+      "Noon Acquires FinalRun: A Game Changer for AI and Mobile Engineering",
+    date: "Jun 2026",
+    url: "https://entrepreneur.economictimes.indiatimes.com/news/noon-acquires-finalrun-a-game-changer-for-ai-and-mobile-engineering/132091281",
+  },
+  {
+    outlet: "The Financial Express",
+    title: "Indian American AI founders acquire Bengaluru startup FinalRun",
+    date: "Jun 2026",
+    url: "https://www.financialexpress.com/life/technology-indian-american-ai-founders-acquire-bengaluru-startup-finalrun-4279859/",
+  },
+  {
     outlet: "Android Weekly #723 · Libraries & Code",
     title:
       "FinalRun agent — An AI-driven CLI that tests Android and iOS apps using plain-English YAML specs",
@@ -32,7 +45,7 @@ const press: Press[] = [
     title:
       "2-person startup FinalRun sets new global record as top autonomous mobile AI agent, surpassing DeepSeek, Alibaba, and ByteDance",
     date: "Sep 2025",
-    url: "https://cxotoday.com/press-release/2-person-startup-finalrun-sets-new-global-record-as-top-autonomous-mobile-ai-agent-surpassing-deepseek-alibaba-and-bytedance/",
+    url: "https://cxotoday.com/media-coverage/2-person-startup-finalrun-sets-new-global-record-as-top-autonomous-mobile-ai-agent-surpassing-deepseek-alibaba-and-bytedance/",
   },
   {
     outlet: "TimesTech",

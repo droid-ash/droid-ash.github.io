@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ashish Yadav — Co-founder & CTO, FinalRun",
+  title: "Ashish Yadav — Member of Technical Staff, Noon",
   description:
-    "Co-founder and CTO of FinalRun, an AI QA agent for mobile apps. Previously SDE-II at Whatfix and early engineer at Leap and SmartBeings.",
+    "Member of Technical Staff at Noon and former co-founder and CTO of FinalRun. Previously Senior Software Engineer at Whatfix and early engineer at Leap and SmartBeings.",
 };
 
 const themeScript = `

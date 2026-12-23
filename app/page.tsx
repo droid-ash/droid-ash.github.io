@@ -31,21 +31,39 @@ export default function Home() {
         Ashish Yadav
       </h1>
       <p className="mt-7">
-        I am the co-founder and CTO of{" "}
-        <ExtLink href="https://finalrun.app">FinalRun</ExtLink>, an AI QA agent
-        for mobile apps.
+        I&apos;m a Member of Technical Staff building{" "}
+        <ExtLink href="https://noon.design/">Noon Design</ExtLink>. I previously
+        co-founded and served as CTO of{" "}
+        <ExtLink href="https://www.finalrun.app/">FinalRun</ExtLink>, an AI QA
+        agent for mobile apps that{" "}
+        <ExtLink href="https://entrepreneur.economictimes.indiatimes.com/news/noon-acquires-finalrun-a-game-changer-for-ai-and-mobile-engineering/132091281">
+          Noon acquired in June 2026
+        </ExtLink>
+        .
       </p>
       <p className="mt-7">
-        In 2025, FinalRun topped Google DeepMind&apos;s{" "}
+        In March 2026, FinalRun{" "}
+        <ExtLink href="https://blogs.finalrun.app/finalrun-achieves-the-new-1-sota-mobile-agent-eclipsing-benchmarks-at-97-4">
+          reported a new best result
+        </ExtLink>{" "}
+        on Google DeepMind&apos;s{" "}
         <ExtLink href="https://google-research.github.io/android_world/">
           Android World
         </ExtLink>{" "}
-        leaderboard for autonomous mobile agents with a{" "}
+        benchmark for autonomous mobile agents, with a{" "}
         <ExtLink href="https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0#gid=0">
           97.4% success rate
         </ExtLink>{" "}
-        (113 / 116 tasks) — ahead of DroidRun ($2.1M raised), Minitap&apos;s
-        mobile-use ($4.1M raised), and Google&apos;s own Gemini Computer Use.
+        (113 / 116 tasks;{" "}
+        <ExtLink href="https://github.com/final-run/finalrun-android-world-benchmark">
+          benchmark repository
+        </ExtLink>
+        ) — ahead of DroidRun (
+        <ExtLink href="https://droidrun.ai/blog/we-raised-2-1m-to-unlock-mobile-for-ai/">
+          €2.1M raised
+        </ExtLink>
+        ), Minitap&apos;s mobile-use ($4.1M raised), and Google&apos;s own Gemini
+        Computer Use.
       </p>
       <p className="mt-7">
         Before FinalRun, I spent eight years on mobile — starting at
@@ -61,7 +79,7 @@ export default function Home() {
         <IntLink href="/work">work</IntLink>. Reach me on{" "}
         <ExtLink href="https://github.com/droid-ash">GitHub</ExtLink>,{" "}
         <ExtLink href="https://twitter.com/droidash">X/Twitter</ExtLink>,{" "}
-        <ExtLink href="https://www.linkedin.com/in/ashdroid/">LinkedIn</ExtLink>
+        <ExtLink href="https://www.linkedin.com/in/droidash/">LinkedIn</ExtLink>
         ,{" "}
         <ExtLink href="https://www.instagram.com/droidash/">Instagram</ExtLink>,
         or by{" "}
