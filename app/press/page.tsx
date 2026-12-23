@@ -32,7 +32,7 @@ const press: Press[] = [
     title:
       "2-person startup FinalRun sets new global record as top autonomous mobile AI agent, surpassing DeepSeek, Alibaba, and ByteDance",
     date: "Sep 2025",
-    url: "https://cxotoday.com/press-release/2-person-startup-finalrun-sets-new-global-record-as-top-autonomous-mobile-ai-agent-surpassing-deepseek-alibaba-and-bytedance/",
+    url: "https://cxotoday.com/media-coverage/2-person-startup-finalrun-sets-new-global-record-as-top-autonomous-mobile-ai-agent-surpassing-deepseek-alibaba-and-bytedance/",
   },
   {
     outlet: "TimesTech",

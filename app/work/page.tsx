@@ -23,15 +23,24 @@ type Role = {
 
 const roles: Role[] = [
   {
+    company: "Noon",
+    title: "Member of Technical Staff",
+    period: "Jun 2026 — Present",
+    url: "https://noon.design/",
+    bullets: [
+      "Building Noon Design, with a focus on mobile engineering and AI.",
+    ],
+  },
+  {
     company: "FinalRun",
     title: "Co-founder & CTO",
-    period: "Nov 2024 — Present",
-    url: "https://finalrun.app",
+    period: "Nov 2024 — Jun 2026",
+    url: "https://www.finalrun.app/",
     bullets: [
-      "Building an AI QA agent for mobile apps that turns product intent into reliable end-to-end test runs on iOS and Android.",
+      "Built an AI QA agent for mobile apps that turns product intent into reliable end-to-end test runs on iOS and Android.",
       <>
         Shipped the open-source{" "}
-        <ExtLink href="https://github.com/final-run/finalrun-agent">
+        <ExtLink href="https://github.com/droid-ash/finalrun-agent">
           FinalRun agent
         </ExtLink>{" "}
         and cloud runner; early teams run full suites on every PR.
@@ -52,7 +61,14 @@ const roles: Role[] = [
         after the Leap acquisition.
       </>,
       "Helped grow mobile ARR by ~$1.4M, landing UPS, NASA-JPL, and Heineken.",
-      "Co-inventor on a pending U.S. patent application, \"System and Method for Element Detection in Mobile Devices\" (PLW Ref 10875-09977 US).",
+      <>
+        Co-inventor on{" "}
+        <ExtLink href="https://patentsgazette.uspto.gov/week40/OG/html/1551-1/US12754750-20261006.html">
+          U.S. Patent 12,754,750
+        </ExtLink>
+        , &ldquo;System and Method for Element Detection in Mobile Devices,&rdquo;
+        granted in October 2026.
+      </>,
     ],
   },
   {
